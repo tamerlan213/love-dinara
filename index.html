@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Наша годовщина — Динара ❤️</title>
+
+    <link rel="stylesheet" href="./style.css?v=3">
+</head>
+<body>
+
+    <div id="hearts"></div>
+
+    <audio id="music" loop preload="none">
+        <source src="music/love.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="music-btn"
+            onclick="toggleMusic()">🎵</button>
+
+    <!-- ЭКРАН 1. ЛЮБОВНОЕ ПИСЬМО -->
+
+    <section id="screen1" class="screen active">
+
+        <span class="subtitle">
+            ДЛЯ МОЕЙ ЛЮБИМОЙ ДИНАРЫ
+        </span>
+
+        <div class="envelope" onclick="openLetter()">
+            <div class="letter">Моей любимой ♡</div>
+            <div class="envelope-front"></div>
+            <div class="seal">♥</div>
+        </div>
+
+        <h1>Динара, любимая! ❤️</h1>
+
+        <p>
+            У меня есть для тебя маленький сюрприз,
+            посвящённый нашей истории любви.
+        </p>
+
+        <button class="btn" onclick="openLetter()">
+            Открыть письмо 💌
+        </button>
+
+    </section>
+
+    <!-- ЭКРАН 2. НАША ИСТОРИЯ -->
+
+    <section id="screen2" class="screen">
+
+        <div class="emoji">💞</div>
+
+        <span class="subtitle">
+            НАША ИСТОРИЯ ЛЮБВИ
+        </span>
+
+        <h1>Мы уже вместе...</h1>
+
+        <div class="love-counter">
+
+            <div class="counter-box">
+                <span class="counter-number">4</span>
+                <span class="counter-label">года</span>
+            </div>
+
+            <div class="counter-heart">♥</div>
+
+            <div class="counter-box">
+                <span class="counter-number">11</span>
+                <span class="counter-label">месяцев</span>
+            </div>
+
+        </div>
+
+        <p>
+            Почти пять лет мы пишем нашу
+            прекрасную историю любви.
+        </p>
+
+        <p>
+            За это время было столько счастливых
+            моментов, улыбок, объятий и воспоминаний.
+        </p>
+
+        <p>
+            Спасибо тебе за то, что ты рядом.
+            Я хочу прожить с тобой ещё множество
+            прекрасных дней, месяцев и лет.
+        </p>
+
+        <button class="btn" onclick="showScreen(3)">
+            У меня есть приглашение для тебя 💌
+        </button>
+
+    </section>
+
+    <!-- ЭКРАН 3. ПРИГЛАШЕНИЕ НА ГОДОВЩИНУ -->
+
+    <section id="screen3" class="screen">
+
+        <div class="emoji">🌹</div>
+
+        <span class="subtitle">
+            НАШ ОСОБЕННЫЙ ДЕНЬ
+        </span>
+
+        <h1>Приглашаю тебя на нашу годовщину!</h1>
+
+        <p>
+            Давай вместе отметим наши
+            4 года и 11 месяцев любви.
+        </p>
+
+        <div class="event-card">
+
+            <div class="event-icon">📍</div>
+
+            <div class="event-label">
+                МЕСТО ПРОВЕДЕНИЯ
+            </div>
+
+            <h2>Nan Cakes&amp;Bakes</h2>
+
+            <p>
+                Вкусные десерты, уютная атмосфера
+                и время только для нас двоих.
+            </p>
+
+            <div class="event-divider"></div>
+
+            <div class="event-icon">💗</div>
+
+            <div class="event-label">
+                НАША ГОДОВЩИНА
+            </div>
+
+            <h2>4 года и 11 месяцев вместе</h2>
+
+        </div>
+
+        <h1 class="question">
+            Любимая, отметим этот день вместе?
+        </h1>
+
+        <div class="buttons">
+
+            <button class="btn" onclick="acceptDate()">
+                Да, любимый! ❤️
+            </button>
+
+            <button class="btn secondary"
+                    onclick="showScreen(5)">
+                Давай обсудим время 🌷
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ЭКРАН 4. ПОЗДРАВЛЕНИЕ -->
+
+    <section id="screen4" class="screen">
+
+        <div class="emoji">🥰</div>
+
+        <h1>С нашей годовщиной, любимая!</h1>
+
+        <div class="love-counter">
+
+            <div class="counter-box">
+                <span class="counter-number">4</span>
+                <span class="counter-label">года</span>
+            </div>
+
+            <div class="counter-heart">♥</div>
+
+            <div class="counter-box">
+                <span class="counter-number">11</span>
+                <span class="counter-label">месяцев</span>
+            </div>
+
+        </div>
+
+        <p>
+            Ты — самое прекрасное,
+            что произошло в моей жизни.
+        </p>
+
+        <p>
+            Я хочу, чтобы наша история любви
+            продолжалась ещё много-много лет.
+        </p>
+
+        <div class="love-message">
+            Я люблю тебя, Динара! ❤️
+        </div>
+
+        <div class="event-card">
+
+            <div class="event-icon">☕</div>
+
+            <div class="event-label">
+                МЕСТО НАШЕЙ ВСТРЕЧИ
+            </div>
+
+            <h2>Nan Cakes&amp;Bakes</h2>
+
+            <p>С нетерпением жду нашего вечера!</p>
+
+        </div>
+
+        <div class="signature">
+            Вместе навсегда... ♡
+        </div>
+
+    </section>
+
+    <!-- ЭКРАН 5 -->
+
+    <section id="screen5" class="screen">
+
+        <div class="emoji">🌷</div>
+
+        <h1>Конечно, любимая!</h1>
+
+        <p>
+            Мы обязательно выберем удобное время.
+            Главное — провести этот день вместе.
+        </p>
+
+        <button class="btn" onclick="showScreen(3)">
+            Вернуться к приглашению
+        </button>
+
+    </section>
+
+    <footer>
+        Сделано с бесконечной любовью для Динары ♡
+    </footer>
+
+    <script src="./script.js?v=3"></script>
+
+</body>
+</html>
